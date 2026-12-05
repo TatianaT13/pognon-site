@@ -27,6 +27,7 @@
   :root { color-scheme: light dark; --accent: #009F79; }
   body { font-family: -apple-system, system-ui, sans-serif; max-width: 680px; margin: 0 auto; padding: 32px 20px; line-height: 1.6; }
   h1 { font-size: 2rem; margin-bottom: .25rem; }
+  h1 .tag { display: block; font-size: 1.05rem; font-weight: 500; color: #666; margin-top: .25rem; }
   h2 { margin-top: 2rem; }
   a { color: var(--accent); }
   .muted { color: #888; }
@@ -40,13 +41,13 @@
 </head>
 <body>
 <p class="lang"><a href="en/">English</a></p>
-<h1>Pognon</h1>
+<h1>Pognon <span class="tag">l'app budget iPhone sans compte ni connexion bancaire</span></h1>
 <p class="muted">Un gestionnaire de dépenses privé pour iPhone. Vos dépenses, vos données : tout reste sur votre appareil. Pognon fonctionne hors ligne : lecture des tickets, import des relevés et calculs se font sur votre iPhone, sans serveur.</p>
 <p><a class="store" href="https://apps.apple.com/fr/app/pognon/id6829816432">Télécharger sur l'App Store</a><br><span class="muted">Gratuit, sans compte ni publicité. iPhone, iOS 26 ou plus récent.</span></p>
 
 <h2>Questions fréquentes</h2>
 <details><summary>Où sont stockées mes données ?</summary><p>Sur votre iPhone, chiffrées par iOS, et, si vous activez la synchronisation, dans votre iCloud. Jamais sur nos serveurs : Pognon n'en a pas. L'app ne demande aucun compte et ne contient ni publicité ni traqueur.</p></details>
-<details><summary>Pognon fonctionne-t-il hors ligne ?</summary><p>Oui. La lecture des tickets, l'import des relevés, la dictée et tous les calculs se font sur votre iPhone. Aucune connexion n'est nécessaire, sauf pour la synchronisation iCloud si vous l'avez activée.</p></details>
+<details><summary>Pognon fonctionne-t-il hors ligne ?</summary><p>Oui. La lecture des tickets, l'import des relevés et tous les calculs se font sur votre iPhone. La dictée utilise la reconnaissance vocale d'Apple, sur l'appareil quand elle est disponible. Aucune connexion n'est nécessaire, sauf pour la synchronisation iCloud si vous l'avez activée.</p></details>
 <details><summary>Comment ajouter une dépense en trois secondes ?</summary><p>Avec le bouton + dans l'app, le widget « Nouvelle dépense » sur l'écran d'accueil ou de verrouillage, ou en disant à Siri « Ajoute une dépense dans Pognon ». Dans la saisie, le bouton « Dicter » comprend « douze cinquante boulangerie ».</p></details>
 <details><summary>Comment scanner un ticket ?</summary><p>Dans la saisie rapide, touchez l'icône de document en haut à droite, puis prenez une photo, choisissez-en une ou importez un e-ticket PDF. Depuis Mail, « Partager → Pognon » envoie le ticket directement. Le montant, le commerçant, la date et chaque article sont lus sur votre iPhone, et le ticket reste joint à la dépense.</p></details>
 <details><summary>Qu'est-ce que « Sur quoi je dépense » et les remarques de Pognon ?</summary><p>Chaque article de ticket est classé par famille (courses de base, snacks, beauté, ménage…). D'après ces familles et votre rythme de budget, Pognon fait des remarques taquines mais encourageantes. Elles se désactivent dans Réglages → Remarques et rappels.</p></details>
